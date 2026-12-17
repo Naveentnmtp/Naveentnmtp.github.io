@@ -274,33 +274,30 @@ section.content-section {
             <h2>Technical Skills</h2>
             <div class="section-line"></div>
             <p>
-                Technologies across data engineering, business intelligence,
-                AI development, low-code applications and intelligent automation.
+                Technologies across data engineering, analytics,
+                AI development and intelligent automation.
             </p>
         </div>
 
         <div class="skills-grid">
 
-            <!-- PROGRAMMING & DATABASES -->
+            <!-- PROGRAMMING -->
 
             <div class="skill-card">
                 <h3>Programming & Databases</h3>
-
                 <div class="tags">
                     <span class="tag">Python</span>
                     <span class="tag">SQL</span>
                     <span class="tag">SQL Server</span>
                     <span class="tag">PostgreSQL</span>
                     <span class="tag">SQLite</span>
-                    <span class="tag">Data Processing</span>
                 </div>
             </div>
 
-            <!-- BIG DATA & DATA ENGINEERING -->
+            <!-- DATA ENGINEERING -->
 
             <div class="skill-card">
                 <h3>Big Data & Data Engineering</h3>
-
                 <div class="tags">
                     <span class="tag">Apache Hadoop</span>
                     <span class="tag">HDFS</span>
@@ -309,11 +306,10 @@ section.content-section {
                 </div>
             </div>
 
-            <!-- AI & AGENT FRAMEWORKS -->
+            <!-- AI -->
 
             <div class="skill-card">
                 <h3>AI & Agent Frameworks</h3>
-
                 <div class="tags">
                     <span class="tag">LangGraph</span>
                     <span class="tag">LangChain</span>
@@ -327,7 +323,6 @@ section.content-section {
 
             <div class="skill-card">
                 <h3>Microsoft AI Ecosystem</h3>
-
                 <div class="tags">
                     <span class="tag">Microsoft Copilot</span>
                     <span class="tag">Microsoft Copilot Studio</span>
@@ -339,7 +334,6 @@ section.content-section {
 
             <div class="skill-card">
                 <h3>Business Intelligence & Analytics</h3>
-
                 <div class="tags">
                     <span class="tag">Power BI</span>
                     <span class="tag">DAX</span>
@@ -352,20 +346,18 @@ section.content-section {
 
             <div class="skill-card">
                 <h3>Microsoft Power Platform</h3>
-
                 <div class="tags">
                     <span class="tag">Power Apps</span>
                     <span class="tag">Power Automate</span>
-                    <span class="tag">Workflow Automation</span>
                     <span class="tag">Low-Code Development</span>
+                    <span class="tag">Workflow Automation</span>
                 </div>
             </div>
 
-            <!-- BACKEND & APPLICATIONS -->
+            <!-- BACKEND -->
 
             <div class="skill-card">
                 <h3>Backend & Applications</h3>
-
                 <div class="tags">
                     <span class="tag">FastAPI</span>
                     <span class="tag">Streamlit</span>
@@ -373,11 +365,10 @@ section.content-section {
                 </div>
             </div>
 
-            <!-- DEVELOPMENT TOOLS -->
+            <!-- DEVELOPMENT -->
 
             <div class="skill-card">
                 <h3>Development Tools</h3>
-
                 <div class="tags">
                     <span class="tag">GitHub</span>
                     <span class="tag">GitHub Codespaces</span>
@@ -386,11 +377,10 @@ section.content-section {
                 </div>
             </div>
 
-            <!-- AUTOMATION & INTEGRATION -->
+            <!-- AUTOMATION -->
 
             <div class="skill-card">
                 <h3>Automation & Integration</h3>
-
                 <div class="tags">
                     <span class="tag">Python Automation</span>
                     <span class="tag">API Integration</span>
@@ -547,6 +537,65 @@ footer {
         padding: 65px 0;
     }
 }
+/* TECHNICAL SKILLS - CARD DESIGN */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background: #10182b;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 26px 22px;
+    min-width: 0;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.skill-card h3 {
+    color: #38bdf8;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 20px;
+}
+
+.skill-card .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-card .tag {
+    display: inline-block;
+    background: #17223b;
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 6px;
+    padding: 7px 11px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 </style>
 </head>
 
